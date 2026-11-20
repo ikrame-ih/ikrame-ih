@@ -2,7 +2,7 @@
 
 # Ikrame Ibn Hayoun
 
-**Backend Python | FastAPI | PostgreSQL | Applied AI**
+**Data, AI & Software Engineer**
 
 <br/>
 
@@ -27,7 +27,7 @@
 
 ---
 
-Backend Python engineer in Málaga. I build REST APIs with FastAPI, PostgreSQL, Redis, and Celery for systems that must stay consistent under concurrent requests and retries.
+Data, AI and Software Engineer in Málaga, open to remote or hybrid. I bring engineering rigor to data, AI and software projects: data quality from ingestion, models evaluated with real metrics, and software tested and deployed with CI/CD. +3 years of professional experience and production projects. I build with Python and SQL, REST APIs, ETL pipelines with Spark and Kafka, machine learning and generative AI with LLMs and agents, always backed by tests and evals.
 
 Applied AI starts with **ReckonFlow**: structured LLM outputs through closed schemas, deterministic validation in code, and zero authority for the model to approve or pay. I work from written specs, with AI-assisted coding and a human merge (Spec-Driven Development).
 
@@ -35,24 +35,24 @@ Detailed write-ups and screenshots live on [ikrame.dev](https://ikrame.dev).
 
 ### Python Backends & SaaS
 
-- **[ReckonFlow](https://github.com/ikrame-ih/reckon-flow)**: Headless corporate expense and financial reconciliation API. Immutable double-entry ledger, Decimal precision, Redis idempotency middleware, PostgreSQL row locks (`FOR UPDATE`), asynchronous HTTP 202 background jobs, and hybrid RAG search (SQL prefilter, RapidFuzz, vector embeddings via Reciprocal Rank Fusion).  
+- **[ReckonFlow](https://github.com/ikrame-ih/reckon-flow)**: Expense and bank reconciliation REST API for corporate travel. Append-only double-entry ledger, Redis idempotency keys, PostgreSQL row locks (`FOR UPDATE`), background LLM receipt extraction (HTTP 202), and hybrid reconciliation with SQL, RapidFuzz, vector similarity computed in Python (deterministic hashed-token vectors in JSONB; pgvector-ready) and RRF (Reciprocal Rank Fusion).  
   [API Docs (Live)](https://reckon-flow.onrender.com/docs)
 
-- **Validata**: B2B SaaS for batch lookup of Spanish companies by razón social against official BORME records. FastAPI, Celery distributed worker queues, Redis atomic quotas, PostgreSQL, and React. Preserves original dataset columns on export. Co-developed with [Jairo García Antolín](https://jagardev.com/).  
-  *Commercial product, private repository*
+- **Validata**: B2B SaaS that verifies Spanish companies against the BORME (Official Gazette of the Commercial Registry). Batch lookup by company name: the system infers the name column, keeps the original columns on export and flags REVISION_SUGERIDA when the legal form does not match (S.L. vs S.A.). Python, FastAPI, Celery, Redis atomic quotas, PostgreSQL, React, HMAC download tokens, and Stripe Checkout in test mode. Co-developed with [Jairo García Antolín](https://jagardev.com/): we started with me on the frontend and Jairo on the backend; over time he planned and decided and I implemented both front and back.  
+  *Private repository*
 
 ### Published Tools
 
-- **[import-resolve-cli](https://github.com/ikrame-ih/import-resolve-cli)**: Git merge driver and CLI for Python import conflicts using standard library AST. Zero runtime dependencies. Full CI matrix with pytest, mypy, and ruff. Published on [PyPI](https://pypi.org/project/import-resolve-cli/).
+- **[import-resolve-cli](https://github.com/ikrame-ih/import-resolve-cli)**: CLI and Git merge driver that resolves Python import conflicts. Zero runtime dependencies, atomic writes, syntax validation, 40 tests, and a CI/CD release workflow with pytest, mypy, and Ruff. Published on [PyPI](https://pypi.org/project/import-resolve-cli/).
 - **[english-spanish-web-localization](https://www.skills.sh/ikrame-ih/english-spanish-web-localization/english-spanish-web-localization)**: Agent skill with public source on [skills.sh](https://skills.sh). `locale_guard` validates tone and formatting across JSON catalogs (en-GB, en-US, es-ES, es-419).
 
 ### Other Work
 
 - **[Live Event Radar](https://github.com/ikrame-ih/live-event-radar)**: Real-time venue operations dashboard. Next.js, React 19, TypeScript, and pure telemetry state derivations with Zustand.  
   [Live Demo](https://live-event-radar.vercel.app)
-- **[MyPlaythrough](https://github.com/ikrame-ih/my-playthrough)**: Full-stack PERN web application (PostgreSQL, Express, React, Node.js, Docker Compose, Vitest). Capstone for Higher Vocational Degree in Web Development (DAW), graded 10/10.  
+- **[MyPlaythrough](https://github.com/ikrame-ih/my-playthrough)**: Video game library manager with community features. Full-stack PERN application (PostgreSQL, Express, React, Node.js, Docker Compose, Vitest), 43 Vitest tests. Final project for the Higher Vocational Degree in Web Application Development (DAW), graded 10/10.  
   [Live Demo](https://my-playthrough.vercel.app)
-- **Málaga Onboarding**: Expat relocation guide for Málaga TechPark. Deterministic dependency graph API on user path (0€ LLM cost) with LangGraph.js fact-checker for the operator.  
+- **Málaga Onboarding**: Relocation guide for expats joining the PTA (Andalusia Technology Park). Deterministic, LLM-free production plan engine (topological sort, €0 inference), with three local LangGraph.js and Groq agent workflows for content research and fact-checking, UX audits and user-needs analysis.  
   [Live Demo](https://malaga-onboarding.pages.dev/)
 
 ---
@@ -61,10 +61,10 @@ Detailed write-ups and screenshots live on [ikrame.dev](https://ikrame.dev).
 
 ### Stack & Tooling
 
-**Backend:** Python, FastAPI, PostgreSQL, Redis, Celery, SQLAlchemy, Alembic, Pydantic, REST APIs, SQL, Node.js / Express  
-**Applied AI:** PydanticAI, LangGraph, hybrid retrieval / RRF, structured outputs, closed schemas (`extra="forbid"`), prompt engineering, guardrails against prompt injection, Spec-Driven Development (SDD)  
+**Backend:** Python, FastAPI, PostgreSQL, MySQL, Redis, Celery, SQLAlchemy, Alembic, Pydantic, JWT, REST APIs, SQL, Node.js / Express  
+**Applied AI:** LLMs, PydanticAI, Groq, LangChain, LangGraph.js, hybrid retrieval / RRF, structured outputs, closed schemas, prompt engineering, guardrails against prompt injection, Spec-Driven Development (SDD)  
 **Delivery & Ops:** pytest, mypy, Ruff, Docker, Docker Compose, GitHub Actions CI/CD, Prometheus, React, TypeScript, Vitest  
-**Coursework in progress:** PySpark, DataFrames, Spark, NumPy, Pandas, TensorFlow, PyTorch, Kafka (Vocational Master's in AI & Big Data)
+**Coursework in progress:** Specialization Course in Artificial Intelligence and Big Data (vocational master's, Máster FP), IES Zaidín-Vergeles, Sep 2026 to present. Machine learning, deep learning, big data with Hadoop and Spark, NoSQL, natural language processing and responsible AI.
 
 <img src="https://skillicons.dev/icons?i=python,postgres,redis,docker,githubactions,react,typescript,nodejs&theme=light" alt="Stack icons" />
 
